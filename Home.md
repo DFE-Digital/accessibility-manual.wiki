@@ -7,3 +7,5 @@ We'll use this wiki in 2 ways:
 2. document principles or rules for approaching content
 
 This repository is a tool for the team developing the manual, we may change how we structure or maintain it over time, as we learn more about what works best for users.
+
+You can read more about the development of the manual in [our design history](https://design-histories.education.gov.uk/accessibility-manual)
