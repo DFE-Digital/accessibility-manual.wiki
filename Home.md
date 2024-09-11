@@ -1,4 +1,4 @@
-## Welcome to the accessibility-manual wiki
+## Welcome to the accessibility manual wiki
 
 This is a space for DesignOps to document our approach to content in the Accessibility and inclusive design manual.
 
