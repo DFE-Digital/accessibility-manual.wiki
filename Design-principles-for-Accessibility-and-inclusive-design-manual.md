@@ -1,4 +1,4 @@
-We developed the 4 design principles following feedback from a cross-community workshop where service teams shared what they expected and needed from accessibility and inclusive design guidance.
+We developed 4 design principles following feedback from a cross-community workshop, where service teams shared what they expected and needed from accessibility and inclusive design guidance.
 
 1. We do not duplicate GOV.UK content.
 2. We will create 1 source of truth for digital delivery.
