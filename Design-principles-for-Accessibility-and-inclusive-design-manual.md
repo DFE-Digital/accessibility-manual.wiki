@@ -6,4 +6,4 @@ We developed the 4 design principles following feedback from a cross-community w
 4. We are not focusing on tech we use in DfE.
 
 
-The principles help us to define what is in, and out, of scope for the project.
+The principles will help us to define what is in, and out, of scope for the project.
