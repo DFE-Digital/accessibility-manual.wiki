@@ -8,4 +8,6 @@ We'll use this wiki in 2 ways:
 
 This repository is a tool for the team developing the manual, we may change how we structure or maintain it over time, as we learn more about what works best for users.
 
+We [document design thinking in Figma](https://www.figma.com/design/cTLyUmXNsIg8MT2NefYOkA/Manual?node-id=0-1&t=G0ixipXJXHS2NcYk-1)
+
 You can read more about the development of the manual in [our design history](https://design-histories.education.gov.uk/accessibility-manual).
