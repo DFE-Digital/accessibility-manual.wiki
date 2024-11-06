@@ -38,6 +38,10 @@ So things like plain language and not using acronyms.
 
 It's usable for people with English as a first language, but also reduces their cognitive load. It's usable for people with English and an additional language, and also usable for someone who might be dyslexic or have a cognitive disability which causes short-term memory issues. 
 
+### Products or websites
+
+Not services. We refer to products and websites in terms of accessibility. This is what accessibility legislation covers. Products and websites make up services.
+
 ### System 
 
 We do not use this word. Service teams think of products or services. 
