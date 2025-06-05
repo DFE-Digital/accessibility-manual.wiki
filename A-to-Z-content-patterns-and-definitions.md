@@ -54,6 +54,8 @@ If we are talking about things people should do from a policy or standard, we sa
 
 We do not use ‘you’, as it can feel imposing.
 
+We are aware that people can use the manual to upskill and learn about accessibility, we use terms such as, 'Learn about....' if introducing details about laws and standards teams must follow.
+
 ### Usable and usability  
 
 Usable and usability are less centred on making things accessible, and more around intuitive design, logical layouts, expected behaviours and structures to pages which make sense. 
