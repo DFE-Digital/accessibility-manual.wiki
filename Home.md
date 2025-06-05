@@ -10,4 +10,6 @@ This repository is a tool for the team developing the manual. We may change how 
 
 We [document design thinking in Figma](https://www.figma.com/design/cTLyUmXNsIg8MT2NefYOkA/Manual?node-id=0-1&t=G0ixipXJXHS2NcYk-1).
 
+We sketched our [redesign for navigation in lucid](https://lucid.app/lucidspark/12773494-888d-4168-855c-6a0525b6c2a9/edit?invitationId=inv_8fa3c151-0c2a-43ad-b6ac-e130f7d78e1a&page=0_0#).
+
 You can read more about the development of the manual in [our design history](https://design-histories.education.gov.uk/accessibility-manual).
